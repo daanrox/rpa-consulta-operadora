@@ -1,0 +1,4 @@
+Bot/
+__pycache__/
+*.pyc
+build/
