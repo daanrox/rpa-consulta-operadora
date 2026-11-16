@@ -4,7 +4,6 @@ Aplicativo para Windows que descobre a operadora atual de uma lista de números 
 
 Ele é um RPA (automação de processos): abre o Chrome, acessa a consulta pública de histórico de portabilidade da ABR Telecom, preenche cada número, resolve o captcha por meio do serviço Anti-Captcha e anota o resultado. Tudo o que seria feito à mão, número por número, é feito sozinho.
 
-Consulta usada: https://consultanumero.abrtelecom.com.br/consultanumero/consulta/consultaHistoricoRecenteCtg
 
 
 ## Como funciona
@@ -89,4 +88,4 @@ Dúvidas ou suporte:
 
 ---
 
-Desenvolvido por [DAANROX](https://daanrox.com)
+"Consagre ao Senhor tudo o que você faz, e os seus planos serão bem-sucedidos."
