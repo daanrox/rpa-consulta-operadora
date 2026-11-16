@@ -7,6 +7,9 @@ Ele é um RPA (automação de processos): abre o Chrome, acessa a consulta públ
 Consulta usada: https://consultanumero.abrtelecom.com.br/consultanumero/consulta/consultaHistoricoRecenteCtg
 
 
+![Consultar Operadoras](front_example.png)
+
+
 ## Como funciona
 
 1. Você coloca os números na lista.
