@@ -1,4 +1,13 @@
-from PyInstaller.utils.hooks import collect_submodules
+from PyInstaller.utils.hooks import collect_all
+
+datas = [('rox-footer.ico', '.')]
+binaries = []
+hiddenimports = []
+for pkg in ('selenium', 'webdriver_manager', 'anticaptchaofficial'):
+    d, b, h = collect_all(pkg)
+    datas += d
+    binaries += b
+    hiddenimports += h
 
 block_cipher = None
 
@@ -6,9 +15,9 @@ block_cipher = None
 a = Analysis(
     ['front.py'],
     pathex=[],
-    binaries=[],
-    datas=[('rox-footer.ico', '.')],
-    hiddenimports=collect_submodules('anticaptchaofficial'),
+    binaries=binaries,
+    datas=datas,
+    hiddenimports=hiddenimports,
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
